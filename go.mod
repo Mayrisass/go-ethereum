@@ -179,3 +179,5 @@ tool (
 	golang.org/x/tools/cmd/stringer
 	google.golang.org/protobuf/cmd/protoc-gen-go
 )
+
+replace golang.org/x/crypto v0.48.0 => patch.socket.dev/gopatch/98b49496-eaff-4aaa-ae68-78731150f1af v0.48.0-socketpatch.1
